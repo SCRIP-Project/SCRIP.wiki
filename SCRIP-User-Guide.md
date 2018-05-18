@@ -1,6 +1,6 @@
 # SCRIP Quick User's Guide
 
-A more complete user and reference guide is included as part of the distribution with a pdf attached here.
+A more complete user and reference guide is included as part of the distribution [with a pdf attached here.](files/SCRIPusers.pdf).
 
 ## Building SCRIP
 
