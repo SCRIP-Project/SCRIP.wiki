@@ -1,3 +1,5 @@
+[[images/SCRIPBanner.jpg]]
+
 # Spherical Coordinate Remapping and Interpolation Package (SCRIP)
 
 
