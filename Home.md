@@ -14,6 +14,6 @@ SCRIP currently supports five remapping options:
 
 SCRIP functionality has been included in a number of climate models and climate frameworks. It is freely available under essentially a BSD license located here. It was developed largely by Philip Jones and was released as Los Alamos Software Release LACC 98-45.
 
-Note that SCRIP is no longer officially supported, so any fixes or improvements by the broader community is quite welcome.
+Note that SCRIP is no longer officially supported, so any fixes or improvements by the broader community are quite welcome.
 
 For documentation, see the [User's Guide](files/SCRIPusers.pdf).
